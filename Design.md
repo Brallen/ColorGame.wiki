@@ -1,2 +1,2 @@
 Base Design
-![alt text](./images/Base\ Design.png "Design")
+![alt text](./images/Base Design.png "Design")
