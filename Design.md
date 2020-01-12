@@ -11,4 +11,4 @@ Spacing
 Constants
 ![Constants](images/Constants.png "Constants")
 Colors
-![Colors](images/Colors.png =250px "Colors")
+![Colors](images/Colors.png "Colors")
